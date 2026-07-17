@@ -3,6 +3,15 @@
 > **Schedule:** Sat-Tues 4 PM  
 > **Assignment 8:** JavaScript - What's For Dinner
 
+
+| Information | Value |
+|-------------|-------|
+| **Course** | Route Academy Web Development (C48) |
+| **Instructor** | Amr Tarek |
+| **Schedule** | Sat-Tues 4 PM |
+| **Assignment** | JavaScript - What's For Dinner |
+
+
 # What's For Dinner 🍽️
 
 A daily meal inspiration web application designed to help you decide what to eat. This project generates random delicious recipes with complete details to guide you through the cooking process.
