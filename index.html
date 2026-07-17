@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link rel="icon" href="./imgs/favicon.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="./css/bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar bg-body-tertiary navbar-expand-lg py-3">
+        <div class="container">
+          <div class="d-flex justify-content-between align-items-center">
+            <div>
+              <a class="navbar-brand rounded-circle">
+                <span class="fa-solid fa-utensils"></span>
+              </a>
+            </div>
+            <div>
+              <p class="m-0 fs-4 fw-bold">What's For Dinner</p>
+              <p class="m-0 fs-7">Your daily meal inspiration</p>
+            </div>
+          </div>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div
+            class="navbar-buttons collapse navbar-collapse justify-content-lg-end"
+            id="navbarNavDropdown"
+          >
+            <div
+              class="d-flex flex-column mt-3 gap-2 flex-lg-row mt-lg-0 align-items-lg-center"
+            >
+              <button>
+                <span class="fa-solid fa-bookmark"></span>
+              </button>
+              <button>
+                <span class="fa-solid fa-clock-rotate-left"></span>
+              </button>
+              <button>
+                <span class="fa-solid fa-gear"></span>
+              </button>
+
+              <button>
+                <img
+                  src="./imgs/avatar-1.jpg"
+                  alt=""
+                  srcset=""
+                  class="rounded-circle user-img"
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="custom-container my-5">
+        <div class="meal rounded-4 overflow-auto">
+          <div class="row h-100 g-0">
+            <div class="col-lg-5 position-relative">
+              <img
+                id="imageSrc"
+                src="./imgs/meal-1.avif"
+                alt=""
+                class="meal-img"
+              />
+
+              <div class="position-absolute bg-light meal-rate rounded-pill">
+                <span class="fa-solid fa-star text-yellow-400"></span>
+                <span id="rating" class="fw-bold">4.6</span>
+                <span class="fs-8 text-muted"
+                  >( <span id="reviews">289</span> reviews )</span
+                >
+              </div>
+
+              <div
+                class="d-flex justify-content-around position-absolute meal-times bg-light rounded-4"
+              >
+                <div class="d-flex flex-column align-items-center gap-1">
+                  <span class="fa-solid fa-clock fs-4 text-orange-500"></span>
+                  <span class="fs-8 text-muted">Prep Time</span>
+                  <span class="fs-7 fw-bolder">
+                    <span id="prepTime" class="prepTime">20</span>
+                    min
+                  </span>
+                </div>
+
+                <div class="d-flex flex-column align-items-center gap-1">
+                  <span
+                    class="fa-solid fa-fire-burner fs-4 text-red-500"
+                  ></span>
+                  <span class="fs-8 text-muted">Cook Time </span>
+                  <span class="fs-7 fw-bolder">
+                    <span id="cookTime">30</span>
+                    min
+                  </span>
+                </div>
+
+                <div class="d-flex flex-column align-items-center gap-1">
+                  <span class="fa-solid fa-users fs-4 text-blue-500"></span>
+                  <span class="fs-8 text-muted">Servings</span>
+                  <span class="fs-7 fw-bolder">
+                    <span id="servings">4</span>
+                    people
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-7 p-4">
+              <div
+                class="d-flex justify-content-between align-items-center gap-3"
+              >
+                <div class="">
+                  <div class="meal-badge mb-3">
+                    <span
+                      id="difficulty"
+                      class="rounded-pill text-green-700 bg-green-100 me-2"
+                    >
+                      Easy
+                    </span>
+                    <span
+                      id="region"
+                      class="rounded-pill text-blue-700 bg-blue-100"
+                    >
+                      Asian
+                    </span>
+                  </div>
+
+                  <h1 id="name" class="fw-bold">Vegetable Curry</h1>
+                  <p id="desc" class="fs-5">
+                    Hearty vegetarian curry with coconut milk
+                  </p>
+                </div>
+
+                <div class="d-flex gap-3 meal-btns">
+                  <button>
+                    <span class="fa-solid fa-bookmark"></span>
+                  </button>
+                  <button>
+                    <span class="fa-solid fa-share-nodes"></span>
+                  </button>
+                </div>
+              </div>
+
+              <div
+                id="extendedPreparationTime"
+                class="extended-preparation-time my-3 d-flex align-items-center gap-0"
+              >
+                <span
+                  class="fa-solid fa-triangle-exclamation text-red-500 fs-4 mx-3"
+                >
+                </span>
+                <div class="">
+                  <p class="fw-semibold text-red-800 mb-1">
+                    Extended Preparation Time
+                  </p>
+                  <p class="fs-7 text-red-600">
+                    This recipe requires more than 45 minutes to prepare. Plan
+                    accordingly!
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <nav class="mb-4">
+                  <div
+                    class="nav nav-tabs row row-cols-4"
+                    id="nav-tab"
+                    role="tablist"
+                  >
+                    <button
+                      class="nav-link active"
+                      id="nav-home-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#nav-home"
+                      type="button"
+                      role="tab"
+                      aria-controls="nav-home"
+                      aria-selected="true"
+                    >
+                      <span class="fa-solid fa-list-check"></span>
+                      Ingredients
+                    </button>
+                    <button
+                      class="nav-link"
+                      id="nav-profile-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#nav-profile"
+                      type="button"
+                      role="tab"
+                      aria-controls="nav-profile"
+                      aria-selected="false"
+                    >
+                      <span class="fa-solid fa-book-open"></span>
+                      Instructions
+                    </button>
+                    <button
+                      class="nav-link"
+                      id="nav-contact-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#nav-contact"
+                      type="button"
+                      role="tab"
+                      aria-controls="nav-contact"
+                      aria-selected="false"
+                    >
+                      <span class="fa-solid fa-chart-pie"></span>
+                      Nutrition
+                    </button>
+                    <button
+                      class="nav-link"
+                      id="nav-chefTips-tab"
+                      data-bs-toggle="tab"
+                      data-bs-target="#nav-chefTips"
+                      type="button"
+                      role="tab"
+                      aria-controls="nav-chefTips"
+                      aria-selected="false"
+                    >
+                      <span class="fa-solid fa-lightbulb"></span>
+                      Chef's Tips
+                    </button>
+                  </div>
+                </nav>
+                <div class="tab-content" id="nav-tabContent">
+                  <div
+                    class="tab-pane fade show active"
+                    id="nav-home"
+                    role="tabpanel"
+                    aria-labelledby="nav-home-tab"
+                    tabindex="0"
+                  >
+                    <ul
+                      id="ingredients"
+                      class="ingredients rounded-4 d-flex flex-column gap-4 h-350 overflow-y-auto"
+                    >
+                      <li>
+                        <span
+                          class="text-white bg-orange-500 list-number-ingredient fs-7 me-2 rounded-circle"
+                        >
+                          1
+                        </span>
+                        <span> 400g chicken thighs, sliced</span>
+                      </li>
+                      <li>
+                        <span
+                          class="text-white bg-orange-500 list-number-ingredient fs-7 me-2 rounded-circle"
+                        >
+                          2
+                        </span>
+                        <span> 400g chicken thighs, sliced</span>
+                      </li>
+                      <li>
+                        <span
+                          class="text-white bg-orange-500 list-number-ingredient fs-7 me-2 rounded-circle"
+                        >
+                          3
+                        </span>
+                        <span> 400g chicken thighs, sliced</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="nav-profile"
+                    role="tabpanel"
+                    aria-labelledby="nav-profile-tab"
+                    tabindex="0"
+                  >
+                    <ul
+                      id="instructions"
+                      class="d-flex instructions flex-column gap-4 h-350 overflow-y-auto"
+                    >
+                      <li>
+                        <span
+                          class="text-white bg-orange-500 fw-bold list-number-instructions fs-5 me-2 rounded-4"
+                        >
+                          1
+                        </span>
+                        <span>
+                          Heat sesame oil in a pan. Cook chicken until browned
+                          on all sides.
+                        </span>
+                      </li>
+                      <li>
+                        <span
+                          class="text-white bg-orange-500 fw-bold list-number-instructions fs-5 me-2 rounded-4"
+                        >
+                          2
+                        </span>
+                        <span>
+                          Add teriyaki sauce to chicken, simmer for 5 minutes
+                          until sauce thickens.
+                        </span>
+                      </li>
+                      <li>
+                        <span
+                          class="text-white bg-orange-500 fw-bold list-number-instructions fs-5 me-2 rounded-4"
+                        >
+                          3
+                        </span>
+                        <span>
+                          Meanwhile, steam broccoli and carrots until
+                          tender-crisp.
+                        </span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="nav-contact"
+                    role="tabpanel"
+                    aria-labelledby="nav-contact-tab"
+                    tabindex="0"
+                  >
+                    <div class="row h-350 overflow-y-auto" id="nutrition">
+                      <!-- calories -->
+
+                      <div class="col-6 px-2">
+                        <div
+                          class="bg-gray-50 py-3 px-4 rounded-3 d-flex align-items-center justify-content-between gap-2"
+                        >
+                          <div class="d-flex align-items-center gap-2">
+                            <div class="calories-icon">
+                              <span class="fa-solid fa-fire"></span>
+                            </div>
+
+                            <span class="fw-bold">Calories</span>
+                          </div>
+
+                          <div class="fs-5 fw-bolder">
+                            <span id="calories">620</span> kcal
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Protein -->
+                      <div class="col-6 px-2">
+                        <div
+                          class="bg-gray-50 py-3 px-4 rounded-3 d-flex align-items-center justify-content-between gap-2"
+                        >
+                          <div class="d-flex align-items-center gap-2">
+                            <div class="Protein-icon">
+                              <span class="fa-solid fa-dumbbell"></span>
+                            </div>
+
+                            <span class="fw-bold">Protein</span>
+                          </div>
+
+                          <div class="fs-5 fw-bolder">
+                            <span id="protein">48</span>g
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Carbohydrates -->
+                      <div class="col-6 px-2">
+                        <div
+                          class="bg-gray-50 py-3 px-4 rounded-3 d-flex align-items-center justify-content-between gap-2"
+                        >
+                          <div class="d-flex align-items-center gap-2">
+                            <div class="carbohydrates-icon">
+                              <span class="fa-solid fa-wheat-awn"></span>
+                            </div>
+
+                            <span class="fw-bold">Carbohydrates</span>
+                          </div>
+
+                          <div class="fs-5 fw-bolder">
+                            <span id="carbohydrates">52</span>g
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Fat -->
+                      <div class="col-6 px-2">
+                        <div
+                          class="bg-gray-50 py-3 px-4 rounded-3 d-flex align-items-center justify-content-between gap-2"
+                        >
+                          <div class="d-flex align-items-center gap-2">
+                            <div class="fat-icon">
+                              <span class="fa-solid fa-droplet"></span>
+                            </div>
+
+                            <span class="fw-bold">Fat</span>
+                          </div>
+
+                          <div class="fs-5 fw-bolder">
+                            <span id="fat">22</span>g
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Fiber -->
+                      <div class="col-6 px-2">
+                        <div
+                          class="bg-gray-50 py-3 px-4 rounded-3 d-flex align-items-center justify-content-between gap-2"
+                        >
+                          <div class="d-flex align-items-center gap-2">
+                            <div class="fiber-icon">
+                              <span class="fa-solid fa-seedling"></span>
+                            </div>
+
+                            <span class="fw-bold">Fiber</span>
+                          </div>
+
+                          <div class="fs-5 fw-bolder">
+                            <span id="fiber">3</span>g
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Sodium -->
+                      <div class="col-6 px-2">
+                        <div
+                          class="bg-gray-50 py-3 px-4 rounded-3 d-flex align-items-center justify-content-between gap-2"
+                        >
+                          <div class="d-flex align-items-center gap-2">
+                            <div class="sodium-icon">
+                              <span class="fa-solid fa-cube"></span>
+                            </div>
+
+                            <span class="fw-bold">Sodium</span>
+                          </div>
+
+                          <div class="fs-5 fw-bolder">
+                            <span id="sodium">1180</span>mg
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="tab-pane fade"
+                    id="nav-chefTips"
+                    role="tabpanel"
+                    aria-labelledby="nav-chefTips-tab"
+                    tabindex="0"
+                  >
+                    <div
+                      id="chefTips"
+                      class="d-flex flex-column gap-3 h-350 overflow-y-auto"
+                    >
+                      <div class="chef-tip">
+                        <p class="ms-3">
+                          <span
+                            class="fa-solid fa-circle-check text-orange-500 fs-6 me-2"
+                          >
+                          </span>
+                          Use pork shoulder for best results - it stays moist
+                        </p>
+                      </div>
+
+                      <div class="chef-tip">
+                        <p class="ms-3">
+                          <span
+                            class="fa-solid fa-circle-check text-orange-500 fs-6 me-2"
+                          >
+                          </span>
+                          Use pork shoulder for best results - it stays moist
+                        </p>
+                      </div>
+
+                      <div class="chef-tip">
+                        <p class="ms-3">
+                          <span
+                            class="fa-solid fa-circle-check text-orange-500 fs-6 me-2"
+                          >
+                          </span>
+                          Use pork shoulder for best results - it stays moist
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="try-another-recipe-btn">
+                <button onclick="generateRandomIndex()">
+                  <span class="fa-solid fa-rotate"></span>
+                  Try Another Recipe
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./js/bootstrap-js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
