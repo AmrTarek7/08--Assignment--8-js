@@ -1,7 +1,9 @@
+<!--
 > **Course:** Route Academy Web Development (C48)  
 > **Instructor:** Amr Tarek  
 > **Schedule:** Sat-Tues 4 PM  
 > **Assignment 8:** JavaScript - What's For Dinner
+-->
 
 
 | Information | Value |
