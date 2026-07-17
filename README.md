@@ -6,12 +6,12 @@
 -->
 
 
-| Information | Value |
-|-------------|-------|
-| **Course** | Route Academy Web Development (C48) |
-| **Instructor** | Amr Tarek |
-| **Schedule** | Sat-Tues 4 PM |
-| **Assignment** | JavaScript - What's For Dinner |
+| Project Details | |
+|-----------------|-------------------------------|
+| Course | Route Academy Web Development (C48) |
+| Instructor | Amr Tarek |
+| Schedule | Sat–Tues 4 PM |
+| Assignment | JavaScript – What's For Dinner |
 
 
 # What's For Dinner 🍽️
